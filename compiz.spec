@@ -23,11 +23,11 @@
 
 Name:	compiz
 Version:	0.9.14.2
-Release:	10
+Release:	11
 Summary:	OpenGL composite manager for Xgl and AIGLX
 Group:		System/X11
 License:	GPLv2+ and LGPLv2+ and MIT
-URL:		https://www.compiz.org/
+URL:		https://github.com/compiz-reloaded/compiz
 Patch0:		compiz-0.9.14.2-compile.patch
 Patch1:		protobuf.patch
 # Parallel intltool-merge runs corrupt one shared cache and emit NULs.
