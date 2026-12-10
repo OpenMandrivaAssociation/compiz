@@ -98,7 +98,6 @@ BuildRequires:	pkgconfig(gl)
 BuildRequires:	pkgconfig(glu)
 BuildRequires:	egl-devel
 BuildRequires:	mesa-common-devel
-BuildRequires:	python-pyrex
 BuildRequires:	desktop-file-utils
 BuildRequires:	metacity-devel
 BuildRequires:  pkgconfig(ice)
